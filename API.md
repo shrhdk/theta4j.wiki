@@ -1,5 +1,7 @@
 # RICOH THETA SDK for Java
 
+!!! work in progress !!!
+
 ## Connect
 
 ```java
